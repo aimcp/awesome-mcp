@@ -130,3 +130,7 @@
 - [Obsidian](https://github.com/smithery-ai/mcp-obsidian) - <img src="./images/languages/typescript.svg" > Read and search through Markdown notes in Obsidian vaults
 - [Qdrant](https://github.com/qdrant/mcp-server-qdrant) - <img src="./images/languages/python.svg" > Implement semantic memory using the Qdrant vector search engine
 - [PBS API](https://github.com/matthewdcage/pbs-mcp-server) - <img src="./images/languages/typescript.svg" > A standalone Model Context Protocol (MCP) server that allows AI models to access the Australian Pharmaceutical Benefits Scheme (PBS) API, which contains information about medicines, pricing, and availability in Australia.
+
+### audio & entertainment
+
+- [myinstants-mcp](https://github.com/austenstone/myinstants-mcp) - <img src="./images/languages/typescript.svg" > A soundboard MCP server with millions of meme sounds from myinstants.com. Search, play, and browse sound categories. `npx myinstants-mcp`
