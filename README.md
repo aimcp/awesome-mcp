@@ -113,6 +113,7 @@
 ### search
 
 - [AWS KB Retrieval](https://github.com/modelcontextprotocol/servers/tree/main/src/aws-kb-retrieval-server) - <img src="./images/languages/typescript.svg" > An MCP server implementation for retrieving information from the AWS Knowledge Base using the Bedrock Agent Runtime.
+- [BGPT MCP](https://github.com/connerlambden/bgpt-mcp) - <img src="./images/languages/python.svg" > Search scientific papers with structured experimental data extracted from full-text studies, returning 25+ fields per paper including methods, results, sample sizes, and quality scores.
 - [Brave Search](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search) - <img src="./images/languages/typescript.svg" > An MCP server implementation that integrates the Brave Search API, providing both web and local search capabilities.
 - [Google Drive](https://github.com/modelcontextprotocol/servers/tree/main/src/gdrive) - <img src="./images/languages/typescript.svg" > This MCP server integrates with Google Drive to allow listing, reading, and searching over files.
 - [Obsidian](https://github.com/smithery-ai/mcp-obsidian) - <img src="./images/languages/typescript.svg" > Read and search through Markdown notes in Obsidian vaults
