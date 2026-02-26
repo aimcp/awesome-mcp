@@ -119,6 +119,10 @@
 - [Qdrant](https://github.com/qdrant/mcp-server-qdrant) - <img src="./images/languages/python.svg" > Implement semantic memory using the Qdrant vector search engine
 - [Search1API](https://github.com/fatwang2/search1api-mcp) - <img src="./images/languages/typescript.svg" > Unified API for search, crawling, and sitemaps by Search1 API
 
+### security
+
+- [Aguara MCP](https://github.com/garagon/aguara-mcp) - <img src="./images/languages/go.svg" > MCP server that gives AI agents security scanning capabilities. Scans skills and configs for prompt injection, credential leaks, exfiltration, and more using 169 built-in detection rules.
+
 ### storage
 
 - [Filesystem](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) - <img src="./images/languages/typescript.svg" > Node.js server implementing Model Context Protocol (MCP) for filesystem operations.
