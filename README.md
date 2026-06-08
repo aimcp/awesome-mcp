@@ -32,6 +32,8 @@
 - [Knowledge Graph Memory](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) - <img src="./images/languages/typescript.svg" > A basic implementation of persistent memory using a local knowledge graph. This lets LLM remember information about the user across chats.
 - [Sequential Thinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking) - <img src="./images/languages/typescript.svg" > An MCP server implementation that provides a tool for dynamic and reflective problem-solving through a structured thinking process.
 
+- [TWZRD Agent Intel](https://intel.twzrd.xyz) - <img src="./images/languages/typescript.svg" > On-chain trust scoring for AI agent wallets on Solana. Provides ,  (free), and  (x402 paid). Enables agents to verify counterparty wallet identity before micropayments.
+
 ### analysis
 
 - [Knowledge Graph Memory](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) - <img src="./images/languages/typescript.svg" > A basic implementation of persistent memory using a local knowledge graph. This lets LLM remember information about the user across chats.
