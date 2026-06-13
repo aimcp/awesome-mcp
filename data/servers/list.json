@@ -261,6 +261,13 @@
       "language": "typescript"
     },
     {
+      "name": "Xquik",
+      "description": "X (Twitter) data and automation through Xquik REST API with MCP tools for read, monitor, draft, and account workflows.",
+      "repo_url": "https://github.com/Xquik-dev/x-twitter-scraper",
+      "tags": ["search", "monitor", "integration"],
+      "language": "typescript"
+    },
+    {
       "name": "ghidraMCP",
       "description": "ghidraMCP is an Model Context Protocol server for allowing LLMs to autonomously reverse engineer applications. It exposes numerous tools from core Ghidra functionality to MCP clients.",
       "repo_url": "https://github.com/LaurieWired/GhidraMCP",
