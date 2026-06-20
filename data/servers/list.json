@@ -142,6 +142,13 @@
       "language": "python"
     },
     {
+      "name": "ax",
+      "description": "Local-first MCP server for querying coding-agent sessions, tool calls, skills, and costs.",
+      "repo_url": "https://github.com/Necmttn/ax",
+      "tags": ["code", "monitor", "analysis"],
+      "language": "typescript"
+    },
+    {
       "name": "Cloudflare",
       "description": "Deploy and manage resources on the Cloudflare developer platform",
       "repo_url": "https://github.com/cloudflare/mcp-server-cloudflare",

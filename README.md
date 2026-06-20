@@ -36,6 +36,7 @@
 
 - [Knowledge Graph Memory](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) - <img src="./images/languages/typescript.svg" > A basic implementation of persistent memory using a local knowledge graph. This lets LLM remember information about the user across chats.
 - [Sequential Thinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking) - <img src="./images/languages/typescript.svg" > An MCP server implementation that provides a tool for dynamic and reflective problem-solving through a structured thinking process.
+- [ax](https://github.com/Necmttn/ax) - <img src="./images/languages/typescript.svg" > Local-first MCP server for querying coding-agent sessions, tool calls, skills, and costs.
 - [Spotify](https://github.com/varunneal/spotify-mcp) - <img src="./images/languages/python.svg" > Control Spotify playback and manage playlists
 
 ### browser
@@ -50,6 +51,7 @@
 - [Git](https://github.com/modelcontextprotocol/servers/tree/main/src/git) - <img src="./images/languages/python.svg" > A Model Context Protocol server for Git repository interaction and automation. This server provides tools to read, search, and manipulate Git repositories via Large Language Models.
 - [GitHub](https://github.com/modelcontextprotocol/servers/tree/main/src/github) - <img src="./images/languages/typescript.svg" > MCP Server for the GitHub API, enabling file operations, repository management, search functionality, and more.
 - [GitLab](https://github.com/modelcontextprotocol/servers/tree/main/src/gitlab) - <img src="./images/languages/typescript.svg" > MCP Server for the GitLab API, enabling project management, file operations, and more.
+- [ax](https://github.com/Necmttn/ax) - <img src="./images/languages/typescript.svg" > Local-first MCP server for querying coding-agent sessions, tool calls, skills, and costs.
 - [E2B (JS)](https://github.com/e2b-dev/mcp-server/tree/main/packages/js) - <img src="./images/languages/typescript.svg" > Execute code in secure cloud sandboxes by E2B
 - [E2B (Python)](https://github.com/e2b-dev/mcp-server/tree/main/packages/python) - <img src="./images/languages/python.svg" > Execute code in secure cloud sandboxes by E2B
 
@@ -103,6 +105,7 @@
 
 - [Sentry](https://github.com/modelcontextprotocol/servers/tree/main/src/sentry) - <img src="./images/languages/python.svg" > A Model Context Protocol server for retrieving and analyzing issues from Sentry.io. This server provides tools to inspect error reports, stacktraces, and other debugging information from your Sentry account.
 - [Axiom](https://github.com/axiomhq/mcp-server-axiom) - <img src="./images/languages/python.svg" > Query and analyze logs, traces, and event data using natural language using Axiom Processing Language (APL).
+- [ax](https://github.com/Necmttn/ax) - <img src="./images/languages/typescript.svg" > Local-first MCP server for querying coding-agent sessions, tool calls, skills, and costs.
 - [Kubernetes](https://github.com/Flux159/mcp-server-kubernetes) - <img src="./images/languages/typescript.svg" > Manage pods, deployments, and services
 - [Spotify](https://github.com/varunneal/spotify-mcp) - <img src="./images/languages/python.svg" > Control Spotify playback and manage playlists
 
