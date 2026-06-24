@@ -294,6 +294,13 @@
       "repo_url": "https://github.com/Hypersequent/qasphere-mcp",
       "tags": ["integration"],
       "language": "typescript"
+    },
+    {
+      "name": "Falconer",
+      "description": "MCP server that gives AI coding agents trusted access to a company's living documentation. Search, read, and update source-of-truth knowledge across engineering docs, runbooks, decisions, code context, and team knowledge.",
+      "repo_url": "https://github.com/FalconerAI/agent-integrations",
+      "tags": ["search", "integration", "ai"],
+      "language": "typescript"
     }
   ]
 }
