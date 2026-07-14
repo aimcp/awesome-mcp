@@ -44,6 +44,7 @@
 - [Puppeteer](https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer) - <img src="./images/languages/typescript.svg" > A Model Context Protocol server that provides browser automation capabilities using Puppeteer. This server enables LLMs to interact with web pages, take screenshots, and execute JavaScript in a real browser environment.
 - [Search1API](https://github.com/fatwang2/search1api-mcp) - <img src="./images/languages/typescript.svg" > Unified API for search, crawling, and sitemaps by Search1 API
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - <img src="./images/languages/typescript.svg" > A Model Context Protocol (MCP) server that provides browser automation capabilities using Playwright. This server enables LLMs to interact with web pages through structured accessibility snapshots, bypassing the need for screenshots or visually-tuned models.
+- [Parley](https://github.com/Satyajeet-04/parley) - <img src="./images/languages/python.svg" > Lightweight CDP browser-automation framework with 14 MCP tools: DOM reading, cookie extraction, JS execution, and AI chat bridging across ChatGPT/Gemini/Claude tabs. Text-only, no screenshots.
 
 ### code
 
